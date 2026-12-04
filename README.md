@@ -3,7 +3,7 @@
 **Version de travail, décembre 2026.**
 Laboratoire EDEHN (UR 7263), Université Le Havre Normandie.
 
-**Accès en ligne :** `https://<compte>.github.io/observatoire-normandie/`
+**Accès en ligne :** `https://zouhair-abh.github.io/observatoire-normandie/`
 
 Ce site montre ce que reçoit chaque commune et chaque intercommunalité normande : les dotations de l'État, les fonds européens et les programmes nationaux d'investissement. Chaque montant est lu au regard de deux choses : le **besoin** du territoire et sa **capacité** à aller chercher les financements.
 
